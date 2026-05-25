@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Teal Quote",
-    "slug": "Teal Quote",
+    "slug": "Teal-quote",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,9 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "bundleIdentifier": "com.hamadinnovations.tealquote",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.hamadinnovations.tealquote",
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
@@ -25,6 +27,14 @@
     },
     "web": {
       "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8874ce93-07d3-42e9-a0fe-a99340f5162d"
+      }
     }
   }
 }
